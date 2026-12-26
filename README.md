@@ -6,6 +6,17 @@ The first multitool i created just test it it's in python you have sherlock the 
 ## Installation on Linux / Kali
 
 git clone https://github.com/kirad0xman-netizen/Mvision-tool-by-Midas-and-Zyron.git
+
 cd Mvision-tool-by-Midas-and-Zyron
+
 unzip "Mvision (3).zip"
 python3 Mvision.py
+
+# If sherlock project is not installed copy and paste this
+
+pipx install sherlock-project	
+
+docker run -it --rm sherlock/sherlock	
+
+dnf install sherlock-project
+
