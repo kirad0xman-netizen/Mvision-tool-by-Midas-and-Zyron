@@ -31,8 +31,8 @@ The first multitool i created just test it it's in python you have sherlock the 
 ## Installation & Usage (Linux / Kali)
 
 
-git clone [https://github.com/kirad0xman-netizen/Mvision-tool-by-Midas-and-Zyron.git](https://github.com/kirad0xman-netizen/Mvision-tool-by-Midas-and-Zyron.git)
+`git clone [https://github.com/kirad0xman-netizen/Mvision-tool-by-Midas-and-Zyron.git](https://github.com/kirad0xman-netizen/Mvision-tool-by-Midas-and-Zyron.git)`
 
-cd Mvision-tool-by-Midas-and-Zyron
+`cd Mvision-tool-by-Midas-and-Zyron`
 
-python3 mvision.py
+`python3 mvision.py`
